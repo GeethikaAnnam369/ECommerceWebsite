@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E-Commerce Website</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🛒 Mini Shopping Cart</h1>
+
+<div class="products">
+
+<div class="card">
+<h2>Headphones</h2>
+<p>$50</p>
+<button onclick="addToCart('Headphones',50)">Add to Cart</button>
+</div>
+
+<div class="card">
+<h2>Keyboard</h2>
+<p>$30</p>
+<button onclick="addToCart('Keyboard',30)">Add to Cart</button>
+</div>
+
+<div class="card">
+<h2>Mouse</h2>
+<p>$20</p>
+<button onclick="addToCart('Mouse',20)">Add to Cart</button>
+</div>
+
+</div>
+
+<h2>Shopping Cart</h2>
+
+<ul id="cart"></ul>
+
+<h2>Total: $<span id="total">0</span></h2>
+
+<script src="script.js"></script>
+
+</body>
+</html>
